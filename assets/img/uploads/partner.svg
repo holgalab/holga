@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="협력 파트너 대체 이미지">
+  <rect width="600" height="600" rx="28" fill="#e8f4fb"/>
+  <circle cx="300" cy="215" r="92" fill="#ABBBC4"/>
+  <path d="M150 492c34-126 117-184 150-184s116 58 150 184" fill="#0086C5"/>
+  <path d="M120 120h360v360H120z" fill="none" stroke="#ffffff" stroke-width="14"/>
+</svg>

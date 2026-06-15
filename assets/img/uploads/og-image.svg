@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="홀가분연구소 대표 이미지">
+  <rect width="1200" height="630" fill="#f5f8fa"/>
+  <rect x="80" y="80" width="1040" height="470" rx="28" fill="#ffffff"/>
+  <circle cx="930" cy="185" r="88" fill="#e8f4fb"/>
+  <rect x="120" y="120" width="96" height="96" rx="18" fill="#003A6A"/>
+  <path d="M146 154h44v40h-44z" fill="none" stroke="#ffffff" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M144 174h50" stroke="#0086C5" stroke-width="10" stroke-linecap="round"/>
+  <text x="120" y="290" font-family="Noto Sans KR, Arial, sans-serif" font-size="56" font-weight="800" fill="#003A6A">문제는 나누고, 참여는 더하고</text>
+  <text x="120" y="370" font-family="Noto Sans KR, Arial, sans-serif" font-size="56" font-weight="800" fill="#0086C5">변화는 곱하고</text>
+  <text x="120" y="450" font-family="Noto Sans KR, Arial, sans-serif" font-size="28" font-weight="600" fill="#3c4651">지역문제해결을 위한 교육·컨설팅·워크숍·연구</text>
+</svg>
